@@ -1,0 +1,11 @@
+Normalization Scheme,Model Family,Evaluation Scope,Brier Score,Reliability (↓),Resolution (↑),Uncertainty,Within-Bin
+Within-Course Z (Raw),Regularized Logistic (L2),Educational Research (n = 215),0.1086,0.0747,0.1358,0.1708,−0.0011
+Within-Course Z (Raw),Regularized Logistic (L2),Elem. Physics Concepts (n = 132),0.0564,0.0224,0.1938,0.2293,−0.0015
+Within-Course Z (Raw),Regularized Logistic (L2),Educational Comm. (n = 88),0.1397,0.0778,0.1785,0.2479,−0.0076
+Within-Course Z (Raw),Regularized Logistic (L2),Pooled OOF (N = 435),0.0990,0.0123,0.1237,0.2132,−0.0028
+Source-Only Z (Raw),Regularized Logistic (L2),Educational Research (n = 215),0.0350,0.0111,0.1450,0.1708,−0.0019
+Source-Only Z (Raw),Regularized Logistic (L2),Elem. Physics Concepts (n = 132),0.0461,0.0121,0.1950,0.2293,−0.0003
+Source-Only Z (Raw),Regularized Logistic (L2),Educational Comm. (n = 88),0.0357,0.0150,0.2271,0.2479,−0.0001
+Source-Only Z (Raw),Regularized Logistic (L2),Pooled OOF (N = 435),0.0385,0.0033,0.1771,0.2132,−0.0010
+Within-Course Z (Raw),HistGradientBoosting (d = 4),Pooled OOF (N = 435),0.1163,0.0144,0.1090,0.2132,−0.0023
+Source-Only Z (Raw),HistGradientBoosting (d = 4),Pooled OOF (N = 435),0.0491,0.0023,0.1654,0.2132,−0.0010

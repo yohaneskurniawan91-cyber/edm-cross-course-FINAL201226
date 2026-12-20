@@ -1,0 +1,37 @@
+family,contrast,metric,role,delta,ci_low,ci_high,p_bootstrap,p_holm_within_metric
+Logistic (L2),Timing added to formative,pooled_AUC,decomposition,0.025,0.0093,0.0421,0.001,0.012
+Logistic (L2),Timing added to formative,macro_F1_0.50,decomposition,0.0296,0.0058,0.0539,0.018,0.02
+Logistic (L2),EI added to formative,pooled_AUC,decomposition,0.0257,0.0103,0.0429,0.001,0.012
+Logistic (L2),EI added to formative,macro_F1_0.50,decomposition,0.0298,0.0066,0.0544,0.01,0.02
+Logistic (L2),EI and timing added to formative,pooled_AUC,decomposition,0.0266,0.0097,0.0445,0.001,0.012
+Logistic (L2),EI and timing added to formative,macro_F1_0.50,decomposition,0.035,0.0117,0.0607,0.003,0.012
+Logistic (L2),Full 12-predictor model vs formative,pooled_AUC,decomposition,0.0255,0.0089,0.0439,0.001,0.012
+Logistic (L2),Full 12-predictor model vs formative,macro_F1_0.50,decomposition,0.0386,0.0155,0.0646,0.001,0.012
+Logistic (L2),Timing added to formative + EI (vs formative + EI),pooled_AUC,descriptive,0.0009,-0.0053,0.007,0.799,
+Logistic (L2),Timing added to formative + EI (vs formative + EI),macro_F1_0.50,descriptive,0.0052,-0.0101,0.0226,0.528,
+Logistic (L2),EI-only vs timing-only (no grades),pooled_AUC,descriptive,0.0666,0.0387,0.0968,0.001,
+Logistic (L2),EI-only vs timing-only (no grades),macro_F1_0.50,descriptive,0.0594,0.0262,0.0949,0.001,
+Random Forest (depth 8),Timing added to formative,pooled_AUC,decomposition,0.0348,0.0174,0.053,0.001,0.012
+Random Forest (depth 8),Timing added to formative,macro_F1_0.50,decomposition,0.0339,0.0113,0.0586,0.005,0.015
+Random Forest (depth 8),EI added to formative,pooled_AUC,decomposition,0.0422,0.0222,0.0641,0.001,0.012
+Random Forest (depth 8),EI added to formative,macro_F1_0.50,decomposition,0.0475,0.0226,0.0752,0.001,0.012
+Random Forest (depth 8),EI and timing added to formative,pooled_AUC,decomposition,0.0437,0.0221,0.0661,0.001,0.012
+Random Forest (depth 8),EI and timing added to formative,macro_F1_0.50,decomposition,0.0517,0.0258,0.0808,0.001,0.012
+Random Forest (depth 8),Full 12-predictor model vs formative,pooled_AUC,decomposition,0.0429,0.0218,0.0653,0.001,0.012
+Random Forest (depth 8),Full 12-predictor model vs formative,macro_F1_0.50,decomposition,0.0479,0.0215,0.0778,0.001,0.012
+Random Forest (depth 8),Timing added to formative + EI (vs formative + EI),pooled_AUC,descriptive,0.0015,-0.0035,0.0065,0.6,
+Random Forest (depth 8),Timing added to formative + EI (vs formative + EI),macro_F1_0.50,descriptive,0.0042,-0.0042,0.0132,0.336,
+Random Forest (depth 8),EI-only vs timing-only (no grades),pooled_AUC,descriptive,0.0754,0.041,0.113,0.001,
+Random Forest (depth 8),EI-only vs timing-only (no grades),macro_F1_0.50,descriptive,0.0419,0.0063,0.0809,0.024,
+HistGB (depth 4),Timing added to formative,pooled_AUC,decomposition,0.0235,0.0051,0.0419,0.008,0.012
+HistGB (depth 4),Timing added to formative,macro_F1_0.50,decomposition,0.0524,0.0288,0.0773,0.001,0.012
+HistGB (depth 4),EI added to formative,pooled_AUC,decomposition,0.0419,0.0217,0.0628,0.001,0.012
+HistGB (depth 4),EI added to formative,macro_F1_0.50,decomposition,0.0799,0.0547,0.1075,0.001,0.012
+HistGB (depth 4),EI and timing added to formative,pooled_AUC,decomposition,0.035,0.0136,0.057,0.002,0.012
+HistGB (depth 4),EI and timing added to formative,macro_F1_0.50,decomposition,0.056,0.0282,0.0841,0.001,0.012
+HistGB (depth 4),Full 12-predictor model vs formative,pooled_AUC,decomposition,0.0345,0.013,0.057,0.001,0.012
+HistGB (depth 4),Full 12-predictor model vs formative,macro_F1_0.50,decomposition,0.0657,0.0391,0.0944,0.001,0.012
+HistGB (depth 4),Timing added to formative + EI (vs formative + EI),pooled_AUC,descriptive,-0.0069,-0.017,0.0027,0.149,
+HistGB (depth 4),Timing added to formative + EI (vs formative + EI),macro_F1_0.50,descriptive,-0.0239,-0.0412,-0.0085,0.003,
+HistGB (depth 4),EI-only vs timing-only (no grades),pooled_AUC,descriptive,0.0877,0.0503,0.1248,0.001,
+HistGB (depth 4),EI-only vs timing-only (no grades),macro_F1_0.50,descriptive,0.0553,0.0156,0.0968,0.007,

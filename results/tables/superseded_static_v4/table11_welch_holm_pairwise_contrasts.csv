@@ -1,0 +1,10 @@
+Edlink SES Stratum,Pairwise Contrast,"Sample Sizes (n₁, n₂)",Mean Diff (Points),95% Confidence Interval,Raw p-value,Holm-Adjusted p
+Low SES (≤ 52.0%),Regular vs. Moderate,"0, 31",—,—,—,—
+Low SES (≤ 52.0%),Moderate vs. Irregular,"31, 105",+7.93,"[+4.56, +11.29]",< 0.0001,0.0001
+Low SES (≤ 52.0%),Regular vs. Irregular,"0, 105",—,—,—,—
+Moderate SES (52.1–59.9%),Regular vs. Moderate,"20, 62",+3.55,"[−1.18, +8.28]",0.1368,0.2735
+Moderate SES (52.1–59.9%),Moderate vs. Irregular,"62, 51",+3.54,"[−0.14, +7.22]",0.0593,0.1780
+Moderate SES (52.1–59.9%),Regular vs. Irregular,"20, 51",+7.09,"[+2.16, +12.02]",0.0060,0.0298
+Active SES (≥ 60.0%),Regular vs. Moderate,"82, 76",+7.05,"[+4.37, +9.74]",< 0.0001,< 0.0001
+Active SES (≥ 60.0%),Moderate vs. Irregular,"76, 8",+4.80,"[−3.83, +13.44]",0.2346,0.2735
+Active SES (≥ 60.0%),Regular vs. Irregular,"82, 8",+11.86,"[+3.19, +20.52]",0.0133,0.0533

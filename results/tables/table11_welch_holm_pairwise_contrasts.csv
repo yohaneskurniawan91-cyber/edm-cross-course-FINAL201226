@@ -1,0 +1,8 @@
+ses_stratum,contrast,n1,n2,mean_diff,raw_p,holm_p
+Low_SES_le_52.0,Moderate_2.5_3.5d vs Irregular_gt_3.5d,16,107,1.18,0.5594,1.0
+Moderate_SES_52.1_59.9,Regular_le_2.5d vs Moderate_2.5_3.5d,5,52,2.45,0.3896,1.0
+Moderate_SES_52.1_59.9,Moderate_2.5_3.5d vs Irregular_gt_3.5d,52,39,-2.52,0.0939,0.4695
+Moderate_SES_52.1_59.9,Regular_le_2.5d vs Irregular_gt_3.5d,5,39,-0.07,0.9787,1.0
+Active_SES_ge_60.0,Regular_le_2.5d vs Moderate_2.5_3.5d,97,101,4.44,0.0006,0.0044
+Active_SES_ge_60.0,Moderate_2.5_3.5d vs Irregular_gt_3.5d,101,18,2.56,0.2567,1.0
+Active_SES_ge_60.0,Regular_le_2.5d vs Irregular_gt_3.5d,97,18,7.0,0.0054,0.0327

@@ -1,0 +1,4 @@
+rule,flagged_pct,precision,recall,accuracy,f1,inner_folds_on_grid_edge
+"Nested cut-offs, inner objective F1",74.71,80.0,97.38,83.45,0.8784,3.0
+"Nested cut-offs, inner objective recall s.t. precision >= 0.90",60.92,84.53,83.9,80.69,0.8421,0.0
+A-priori descriptive rule (in-sample),36.55,96.23,57.3,72.41,0.7183,

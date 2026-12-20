@@ -1,0 +1,11 @@
+scenario,normalization,pooled_AUC,macro_AUC
+Formative only (logistic),source_only,0.9174,0.928
+Mid-exam only (logistic),source_only,0.8967,0.9027
+"Behavioural as defined, Baseline 3a (logistic)",source_only,0.9063,0.9196
+Behavioural quiz-free (logistic),source_only,0.8954,0.9122
+"Clicks and logins only, Ablation 1 (HistGB)",source_only,0.8601,0.8666
+Full 12 (logistic),source_only,0.9429,0.9485
+Mid-exam only (logistic),within_course,0.8748,0.9027
+"Behavioural as defined, Baseline 3a (logistic)",within_course,0.9063,0.9196
+Behavioural quiz-free (logistic),within_course,0.8954,0.9122
+"Clicks and logins only, Ablation 1 (HistGB)",within_course,0.8601,0.8666

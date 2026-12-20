@@ -1,0 +1,7 @@
+inner_objective,held_out_course,mid_z_cut,EI_cut,access_SD_cut,inner_score
+f1,MK_1,1.25,70.0,0.5,0.9079
+f1,MK_2,1.25,70.0,0.5,0.8678
+f1,MK_3,0.75,70.0,0.5,0.8739
+recall_at_precision_0.90,MK_1,0.75,70.0,2.0,0.8716
+recall_at_precision_0.90,MK_2,0.5,70.0,1.5,0.7667
+recall_at_precision_0.90,MK_3,0.5,65.0,2.5,0.7718

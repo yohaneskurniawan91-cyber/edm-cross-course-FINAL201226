@@ -1,0 +1,25 @@
+family,scenario,n_predictors,pooled_AUC,macro_AUC,macro_F1_0.50
+Logistic (L2),Formative_only,3,0.9174,0.928,0.8708
+Logistic (L2),Quiz_only,1,0.8624,0.8697,0.84
+Logistic (L2),EI_only_with_quiz (as published),4,0.9022,0.9153,0.8614
+Logistic (L2),EI_only_quiz_free,4,0.8868,0.9041,0.8519
+Logistic (L2),Timing_only,3,0.8356,0.8452,0.8021
+Logistic (L2),Formative_plus_EI_quiz_free,7,0.9431,0.947,0.9006
+Logistic (L2),Formative_plus_EI_quiz_free_plus_Timing,10,0.9443,0.9493,0.9058
+Logistic (L2),Full_12_quiz_free,12,0.9431,0.9487,0.9094
+Random Forest (depth 8),Formative_only,3,0.8997,0.9143,0.8538
+Random Forest (depth 8),Quiz_only,1,0.8251,0.8302,0.8008
+Random Forest (depth 8),EI_only_with_quiz (as published),4,0.8695,0.8857,0.8352
+Random Forest (depth 8),EI_only_quiz_free,4,0.8666,0.8864,0.8189
+Random Forest (depth 8),Timing_only,3,0.7941,0.8022,0.7933
+Random Forest (depth 8),Formative_plus_EI_quiz_free,7,0.9418,0.9458,0.9064
+Random Forest (depth 8),Formative_plus_EI_quiz_free_plus_Timing,10,0.942,0.9453,0.9048
+Random Forest (depth 8),Full_12_quiz_free,12,0.9431,0.9444,0.9019
+HistGB (depth 4),Formative_only,3,0.9038,0.9211,0.8397
+HistGB (depth 4),Quiz_only,1,0.8431,0.8539,0.7899
+HistGB (depth 4),EI_only_with_quiz (as published),4,0.8716,0.8825,0.8488
+HistGB (depth 4),EI_only_quiz_free,4,0.8644,0.8861,0.8344
+HistGB (depth 4),Timing_only,3,0.7839,0.7932,0.7936
+HistGB (depth 4),Formative_plus_EI_quiz_free,7,0.9466,0.9528,0.9056
+HistGB (depth 4),Formative_plus_EI_quiz_free_plus_Timing,10,0.9382,0.9465,0.8982
+HistGB (depth 4),Full_12_quiz_free,12,0.9413,0.9468,0.9082

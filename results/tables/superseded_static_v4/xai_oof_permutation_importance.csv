@@ -1,0 +1,15 @@
+feature_id,feature_label,oof_delta_r2_mean,oof_delta_r2_sd,share_of_summed_delta_r2_pct
+mid_exam_z,Within-Course Mid-Term Exam Z-Score,0.4021,0.0542,64.15
+assignment_z,Within-Course Mean Assignment Z-Score,0.0414,0.0183,6.6
+access_interval_std_days,"LMS Access Interval Irregularity (SD, days)",0.0405,0.0143,6.46
+student_engagement_score,Composite Edlink Student Engagement Score (SES),0.0393,0.0189,6.27
+quiz_z,Within-Course Mean Quiz Z-Score,0.0363,0.0195,5.79
+course_MK_3,Curricular Context: Educational Communication (MK_3),0.0284,0.0115,4.53
+avg_hours_before_deadline,Mean Assignment Submission Lead Time (hours),0.0178,0.0103,2.84
+course_MK_2,Curricular Context: Basic Concepts of Elem. Physics (MK_2),0.0072,0.0041,1.15
+on_time_submission_ratio,On-Time Assignment Submission Ratio (0.0-1.0),0.0065,0.0036,1.04
+ses_feedback_pct,Edlink SES: Feedback Participation Sub-Score (%),0.0033,0.0021,0.53
+ses_interaction_pct,Edlink SES: Interaction Responsiveness Sub-Score (%),0.0019,0.0014,0.31
+ses_attendance_pct,Edlink SES: Verified Session Attendance Sub-Score (%),0.0008,0.0007,0.12
+lms_total_clicks,Total Pre-Final LMS Activity Clicks,0.0007,0.001,0.12
+lms_login_freq,Total Pre-Final LMS Login Frequency,0.0006,0.0006,0.1

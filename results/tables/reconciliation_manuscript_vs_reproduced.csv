@@ -1,0 +1,35 @@
+item,manuscript,pipeline,difference,status
+Table1 SES mean (total),59.32,59.32,0.0,MATCH
+Table1 Active SES % (total),49.66,49.66,0.0,MATCH
+Table1 weighted grade risk % (total),31.26,31.26,0.0,MATCH
+Table1 uncoupled exam risk % (total),61.38,61.38,0.0,MATCH
+Table4 (manuscript) 5-Fold logistic full acc %,87.13,87.13,0.0,MATCH
+Table4 (manuscript) 5-Fold RF full acc %,85.29,85.29,0.0,MATCH
+Table4 (manuscript) GroupKFold HistGB full acc %,86.16,86.16,0.0,MATCH
+Table4 (manuscript) GroupKFold RF full acc %,82.64,82.64,0.0,MATCH
+Table6 (manuscript) Full logistic macro AUC (within-course),0.9458,0.9458,0.0,MATCH
+Table6 (manuscript) Full RF d8 macro F1 (within-course),0.8224,0.8224,0.0,MATCH
+Table6 (manuscript) Full HistGB d4 macro F1 (within-course),0.8118,0.8118,0.0,MATCH
+Table6 (manuscript) Baseline 1 macro acc % (within-course),63.53,63.53,0.0,MATCH
+Table6 (manuscript) Formative logistic pooled OOF AUC (within-course),0.9,0.9,0.0,MATCH
+Table6 (manuscript) Full logistic pooled OOF AUC (within-course),0.9208,0.9208,0.0,MATCH
+"Sec3.2 bootstrap dPooled AUC Logistic (point, within-course sensitivity)",0.0207,0.0207,0.0,MATCH
+Table7 (manuscript) depth-matched RF minus HistGB pooled dAUC (within-course),0.0126,0.0126,0.0,MATCH
+Sec3.2 Wilcoxon primary W (counts),2.5,2.5,0.0,MATCH
+Sec3.2 Wilcoxon primary exact p (counts),0.0391,0.0391,0.0,MATCH
+Sec3.2 Wilcoxon weighted exact p (counts),0.0156,0.0156,0.0,MATCH
+Table19 (manuscript) descriptive triage flagged %,36.55,36.55,0.0,MATCH
+Table19 (manuscript) descriptive triage precision %,96.23,96.23,0.0,MATCH
+Table19 (manuscript) semi-OOS flagged %,33.56,33.56,0.0,MATCH
+Table18 (manuscript) EWS tau=0.40 F1 (uncoupled),0.8685,0.8685,0.0,MATCH
+Table21 (manuscript) block ΔR2 formative,0.7264,0.7264,0.0,MATCH
+Table21 (manuscript) block ΔR2 EI domain,0.1165,0.1165,0.0,MATCH
+Table21 (manuscript) block ΔR2 temporal,0.0394,0.0394,0.0,MATCH
+Table21 (manuscript) mid_exam_z individual ΔR2,0.253,0.253,0.0,MATCH
+Table24 (manuscript) Model 1 (EI) SES beta,0.843,0.8431,0.0001,MATCH
+Table24 (manuscript) Model 2 (EI + formative) SES beta,0.059,0.0592,0.0002,MATCH
+Table24 (manuscript) Model 2 R2,0.829,0.8293,0.0003,MATCH
+"Table17 (manuscript) Murphy pooled Brier, within-course Z (weighted target)",0.1151,0.1151,0.0,MATCH
+Table25 (manuscript) min k-anonymity cell,7.0,7.0,0.0,MATCH
+Table25 (manuscript) Low EI n,123.0,123.0,0.0,MATCH
+Table25 (manuscript) Active EI n,216.0,216.0,0.0,MATCH

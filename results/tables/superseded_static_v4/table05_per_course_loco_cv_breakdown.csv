@@ -1,0 +1,19 @@
+Held-Out Course (n),Model Family,Form. Acc (%),Form. F1,Form. AUC,Form. Brier,Full Acc (%),Full F1,Full AUC,Full Brier
+Educational Research (n = 215),Regularized Logistic (L2),81.40,0.8347,0.9370,0.1288,85.12,0.8632,0.9541,0.1102
+Educational Research (n = 215),Random Forest (depth = 8),81.40,0.8333,0.9173,0.1348,83.26,0.8475,0.9448,0.1115
+Educational Research (n = 215),HistGradientBoosting (depth = 4),80.00,0.8201,0.9158,0.1389,85.58,0.8646,0.9353,0.1170
+Elem. Physics Concepts (n = 132),Regularized Logistic (L2),85.61,0.8742,0.9476,0.0935,90.15,0.9139,0.9740,0.0680
+Elem. Physics Concepts (n = 132),Random Forest (depth = 8),84.09,0.8627,0.9386,0.0971,87.88,0.8961,0.9639,0.0822
+Elem. Physics Concepts (n = 132),HistGradientBoosting (depth = 4),84.09,0.8662,0.9380,0.0979,90.91,0.9221,0.9665,0.0697
+Educational Comm. (n = 88),Regularized Logistic (L2),81.82,0.8462,0.9259,0.1421,81.82,0.8431,0.9471,0.1298
+Educational Comm. (n = 88),Random Forest (depth = 8),80.68,0.8381,0.9121,0.1459,87.50,0.8972,0.9431,0.1215
+Educational Comm. (n = 88),HistGradientBoosting (depth = 4),79.55,0.8269,0.9178,0.1450,81.82,0.8400,0.9563,0.1343
+Educational Research (n = 215) [Source-Only Norm],Regularized Logistic (L2),83.26,0.8105,0.9349,0.1102,89.77,0.8952,0.9569,0.0804
+Educational Research (n = 215) [Source-Only Norm],Random Forest (depth = 8),82.79,0.8122,0.9207,0.1211,89.77,0.8952,0.9492,0.0864
+Educational Research (n = 215) [Source-Only Norm],HistGradientBoosting (depth = 4),84.19,0.8283,0.9237,0.1207,87.91,0.8738,0.9461,0.0884
+Elem. Physics Concepts (n = 132) [Source-Only Norm],Regularized Logistic (L2),84.09,0.8662,0.9466,0.0911,92.42,0.9351,0.9745,0.0654
+Elem. Physics Concepts (n = 132) [Source-Only Norm],Random Forest (depth = 8),84.85,0.8780,0.9296,0.1043,88.64,0.9068,0.9780,0.0695
+Elem. Physics Concepts (n = 132) [Source-Only Norm],HistGradientBoosting (depth = 4),84.85,0.8718,0.9328,0.1029,92.42,0.9351,0.9726,0.0612
+Educational Comm. (n = 88) [Source-Only Norm],Regularized Logistic (L2),82.95,0.8780,0.9236,0.1192,86.36,0.8947,0.9523,0.0824
+Educational Comm. (n = 88) [Source-Only Norm],Random Forest (depth = 8),84.09,0.8871,0.9132,0.1204,88.64,0.9123,0.9523,0.0838
+Educational Comm. (n = 88) [Source-Only Norm],HistGradientBoosting (depth = 4),84.09,0.8852,0.9167,0.1228,88.64,0.9123,0.9586,0.0768

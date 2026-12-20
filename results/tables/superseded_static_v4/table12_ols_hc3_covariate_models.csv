@@ -1,0 +1,10 @@
+Predictor Variable,Model 1: W/O Formative (β ± SE),Model 1: z (p),M1 VIF,Model 2: Formative-Adj. (β ± SE),Model 2: z (p),M2 VIF
+Intercept,32.347 ± 5.656,5.72 (< 0.001),—,59.237 ± 3.706,15.99 (< 0.001),—
+LMS Access Irregularity (access_interval_std_days),−2.041 ± 0.664,−3.08 (0.0021),3.20,−2.636 ± 0.422,−6.25 (< 0.001),3.22
+Edlink SES (student_engagement_score),+0.377 ± 0.077,4.91 (< 0.001),4.33,+0.271 ± 0.052,5.23 (< 0.001),4.36
+Mean Formative Z-Score (formative_z),—,—,—,+9.727 ± 0.374,26.03 (< 0.001),2.48
+Total LMS Activity Clicks (lms_total_clicks),+0.060 ± 0.008,7.78 (< 0.001),3.53,−0.009 ± 0.006,−1.50 (0.1343),4.48
+Total LMS Login Frequency (lms_login_freq),+0.160 ± 0.056,2.87 (0.0041),2.46,+0.023 ± 0.036,0.65 (0.5149),2.51
+Course: Basic Concepts of Elem. Physics (MK_2),−1.689 ± 0.782,−2.16 (0.0307),1.13,−2.718 ± 0.491,−5.53 (< 0.001),1.14
+Course: Educational Communication (MK_3),−5.606 ± 0.965,−5.81 (< 0.001),1.13,−5.232 ± 0.615,−8.51 (< 0.001),1.13
+Model Fit (R² / Adjusted R²),0.6990 / 0.6948,,,0.8814 / 0.8795,,

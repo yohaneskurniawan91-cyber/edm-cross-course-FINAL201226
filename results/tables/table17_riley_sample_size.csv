@@ -1,0 +1,2 @@
+criterion,candidate_parameters,R2_cs_apparent,required_n,observed_n,events,events_per_parameter
+Riley 1: shrinkage >= 0.9 (full logistic model),12,0.5429,130,435,267,22.25

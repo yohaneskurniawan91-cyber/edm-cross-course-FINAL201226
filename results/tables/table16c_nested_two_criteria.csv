@@ -1,0 +1,4 @@
+rule,flagged_pct,precision,recall,accuracy,f1,inner_folds_on_grid_edge
+"Nested two-criterion cut-offs, inner objective F1",74.71,80.0,97.38,83.45,0.8784,0.0
+"Nested two-criterion cut-offs, inner objective recall s.t. precision >= 0.90",54.94,88.28,79.03,80.69,0.834,0.0
+Two-criterion descriptive rule (in-sample),37.47,95.71,58.43,72.87,0.7256,

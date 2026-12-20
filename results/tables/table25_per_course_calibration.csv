@@ -1,0 +1,4 @@
+course,n,observed_prevalence,mean_predicted,obs_minus_pred,citl_logit_shift,calibration_slope,slope_ci_low,slope_ci_high,pooled_slope_note
+MK_1,215,0.5535,0.5697,-0.0162,-0.219,0.688,0.557,0.935,logistic recalibration of the out-of-fold logit within held-out course
+MK_2,132,0.6591,0.6545,0.0046,0.053,1.093,0.8,1.925,logistic recalibration of the out-of-fold logit within held-out course
+MK_3,88,0.6932,0.7141,-0.0209,-0.263,1.264,0.927,2.435,logistic recalibration of the out-of-fold logit within held-out course

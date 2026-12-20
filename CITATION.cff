@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this software, validation pipeline, or statistical outputs, please cite the associated article."
+title: "Exploratory Cross-Course Transfer of Multi-Source Early-Warning Models: A Three-Course Study in Learning Analytics"
+version: 2.0.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/yohaneskurniawan91-cyber/edm-cross-course-FINAL"
+authors:
+  - family-names: Kurniawan
+    given-names: Yohanes
+    orcid: "https://orcid.org/0000-0003-0326-0177"
+    affiliation: "Faculty of Education, Universitas Katolik Indonesia Santu Paulus Ruteng, Indonesia"
+    email: yohaneskurniawan91@gmail.com
+  - family-names: Payong
+    given-names: Marselus Ruben
+    affiliation: "Faculty of Education, Universitas Katolik Indonesia Santu Paulus Ruteng, Indonesia"
+  - family-names: Jelatu
+    given-names: Silfanus
+    affiliation: "Faculty of Education, Universitas Katolik Indonesia Santu Paulus Ruteng, Indonesia"
+    email: djelatusilfanus@gmail.com
+  - family-names: Jundu
+    given-names: Ricardus
+    affiliation: "Faculty of Education, Universitas Katolik Indonesia Santu Paulus Ruteng, Indonesia"
+    email: ricardjundu@gmail.com
+  - family-names: Nendi
+    given-names: Fransiskus
+    affiliation: "Faculty of Education, Universitas Katolik Indonesia Santu Paulus Ruteng, Indonesia"
+    email: fransiskusnendi@gmail.com
+  - family-names: Pantaleon
+    given-names: Kristianus Viktor
+    affiliation: "Faculty of Education, Universitas Katolik Indonesia Santu Paulus Ruteng, Indonesia"
+    email: christianvictor1979@gmail.com
+keywords:
+  - Learning Analytics
+  - Educational Data Mining
+  - Cross-Course Generalizability
+  - Engagement Index (EI)
+  - HistGradientBoosting
+  - Explainable AI
+  - Leave-One-Course-Out Validation
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Kurniawan
+      given-names: Yohanes
+      orcid: "https://orcid.org/0000-0003-0326-0177"
+    - family-names: Payong
+      given-names: Marselus Ruben
+    - family-names: Jelatu
+      given-names: Silfanus
+    - family-names: Jundu
+      given-names: Ricardus
+    - family-names: Nendi
+      given-names: Fransiskus
+    - family-names: Pantaleon
+      given-names: Kristianus Viktor
+  title: "Exploratory Cross-Course Transfer of Multi-Source Early-Warning Models: A Three-Course Study in Learning Analytics"
+  year: 2026

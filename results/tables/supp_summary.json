@@ -1,0 +1,59 @@
+{
+  "validation": {
+    "full_logistic_source_pooled_AUC (expect 0.9429)": 0.9429,
+    "formative_logistic_source_pooled_AUC (expect 0.9174)": 0.9174,
+    "midexam_logistic_source_pooled_AUC (expect 0.8967)": 0.8967,
+    "baseline3a_within_macro_AUC (expect 0.9196)": 0.9196,
+    "baseline3a_within_pooled_AUC (expect 0.9063)": 0.9063,
+    "baseline2_within_macro_AUC (expect 0.9027)": 0.9027,
+    "baseline2_within_pooled_AUC (expect 0.8748)": 0.8748
+  },
+  "holm_table23": {
+    "raw_p": [
+      0.5594,
+      0.3896,
+      0.0939,
+      0.9787,
+      0.0006,
+      0.2567,
+      0.0054
+    ],
+    "holm_family_of_7": [
+      1.0,
+      1.0,
+      0.4695,
+      1.0,
+      0.0042,
+      1.0,
+      0.0324
+    ],
+    "holm_family_of_3_active_only": [
+      0.0018,
+      0.2567,
+      0.0108
+    ],
+    "reported_in_table_11": [
+      0.4695,
+      1.0,
+      1.0,
+      1.0,
+      0.0044,
+      1.0,
+      0.0327
+    ]
+  },
+  "correlations": {
+    "r_access_sd_vs_final_exam_score": -0.6458,
+    "r_on_time_ratio_vs_access_sd": -0.6485,
+    "r_ei_vs_access_sd": -0.8533
+  },
+  "note": "Wilcoxon in src/02 compares HistGB d4 vs RF d8 (full 12-predictor models) on the 10 GroupKFold classes, using counts of correct classifications (W = 2.5, p = 0.0391 uncoupled) and class accuracy proportions (p = 0.0312). Weighted target: W = 2.0, p = 0.0156 (counts).",
+  "table20_columns": [
+    "family",
+    "scenario",
+    "n_predictors",
+    "pooled_AUC",
+    "macro_AUC",
+    "macro_F1_0.50"
+  ]
+}

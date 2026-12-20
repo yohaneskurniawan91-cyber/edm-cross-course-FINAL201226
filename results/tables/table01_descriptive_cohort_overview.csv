@@ -1,0 +1,5 @@
+course_id,course_name,semester,sks_total,n_classes,n_students,pre_final_mean_65,pre_final_sd_65,pre_final_mean_100,pre_final_sd_100,ses_mean,ses_sd,active_ses_pct,weighted_grade_risk_pct,uncoupled_exam_risk_pct
+MK_1,Penelitian Pendidikan,5.0,15,5,215,49.97,6.43,76.87,9.9,60.09,13.0,51.63,20.93,55.35
+MK_2,Konsep Dasar Fisika SD,3.0,6,3,132,47.54,6.57,73.13,10.11,57.89,12.96,46.21,37.12,65.91
+MK_3,Komunikasi Pendidikan,1.0,4,2,88,44.86,6.58,69.02,10.12,59.59,12.76,50.0,47.73,69.32
+TOTAL,Total / Overall Portfolio,,25,10,435,48.2,6.79,74.15,10.44,59.32,12.94,49.66,31.26,61.38

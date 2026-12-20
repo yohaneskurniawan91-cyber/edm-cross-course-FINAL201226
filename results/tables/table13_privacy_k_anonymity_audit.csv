@@ -1,0 +1,11 @@
+course_id,course_name,class_id,Low_SES_le_52.0,Moderate_SES_52.1_59.9,Active_SES_ge_60.0,class_total
+MK_1,Penelitian Pendidikan,KLS_01,14,11,17,42
+MK_1,Penelitian Pendidikan,KLS_02,10,9,26,45
+MK_1,Penelitian Pendidikan,KLS_03,13,9,19,41
+MK_1,Penelitian Pendidikan,KLS_04,11,10,23,44
+MK_1,Penelitian Pendidikan,KLS_05,9,8,26,43
+MK_2,Konsep Dasar Fisika SD,KLS_06,19,7,20,46
+MK_2,Konsep Dasar Fisika SD,KLS_07,8,12,22,42
+MK_2,Konsep Dasar Fisika SD,KLS_08,13,12,19,44
+MK_3,Komunikasi Pendidikan,KLS_09,12,9,22,43
+MK_3,Komunikasi Pendidikan,KLS_10,14,9,22,45

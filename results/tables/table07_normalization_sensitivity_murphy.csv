@@ -1,0 +1,11 @@
+scheme,scope,brier,reliability,resolution,uncertainty,within_bin
+Within-Course Z (Raw),MK_1,0.1278,0.0832,0.1187,0.1655,-0.0021
+Within-Course Z (Raw),MK_2,0.0748,0.0305,0.1881,0.2334,-0.001
+Within-Course Z (Raw),MK_3,0.1444,0.1035,0.2072,0.2495,-0.0014
+Within-Course Z (Raw),Pooled_OOF,0.1151,0.0211,0.1196,0.2149,-0.0013
+Source-Only Z (Raw),MK_1,0.0388,0.0075,0.1347,0.1655,0.0004
+Source-Only Z (Raw),MK_2,0.0468,0.0124,0.1976,0.2334,-0.0014
+Source-Only Z (Raw),MK_3,0.0376,0.0113,0.2225,0.2495,-0.0008
+Source-Only Z (Raw),Pooled_OOF,0.0409,0.003,0.1762,0.2149,-0.0007
+Within-Course Z (Raw) [HistGB],Pooled_OOF,0.1203,0.0188,0.1121,0.2149,-0.0013
+Source-Only Z (Raw) [HistGB],Pooled_OOF,0.0502,0.0028,0.1665,0.2149,-0.001

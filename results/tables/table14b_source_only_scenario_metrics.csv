@@ -1,0 +1,7 @@
+family,scenario,normalization,macro_AUC,pooled_AUC,macro_F1_0.50,macro_Brier,check_vs_table04_macroAUC_diff
+Logistic (L2),formative_only,source_only_pooled,0.928,0.9174,0.8708,0.1109,
+Logistic (L2),full,source_only_pooled,0.9485,0.9429,0.9094,0.0868,
+Random Forest (depth 8),formative_only,source_only_pooled,0.9143,0.8997,0.8538,0.1253,0.0
+Random Forest (depth 8),full,source_only_pooled,0.9442,0.9426,0.9018,0.0916,0.0
+HistGB (depth 4),formative_only,source_only_pooled,0.9211,0.9038,0.8397,0.1271,0.0
+HistGB (depth 4),full,source_only_pooled,0.9445,0.9383,0.9054,0.09,0.0

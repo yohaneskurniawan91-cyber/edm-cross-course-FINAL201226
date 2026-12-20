@@ -1,0 +1,3 @@
+contrast,delta_pooled_auc_point,auc_ci_95,auc_p_raw,delta_macro_f1_point,f1_ci_95,f1_p_raw,auc_p_holm
+Full_MultiSource_Logistic_L2 minus Baseline_2_MidExam_Only_Linear,0.0459,"[0.0218, 0.0696]",0.001,0.0373,"[-0.0013, 0.0781]",0.056,0.002
+Full_MultiSource_RF_d8 minus Baseline_2_MidExam_Only_Linear,0.0497,"[0.0232, 0.0762]",0.001,0.0414,"[-0.0027, 0.0848]",0.064,0.002

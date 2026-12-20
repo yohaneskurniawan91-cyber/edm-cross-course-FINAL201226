@@ -1,0 +1,42 @@
+================================================================================
+EDM CROSS-COURSE MULTI-SOURCE LEARNING ANALYTICS PIPELINE RUN LOG (revised; see README)
+================================================================================
+Python Version        : 3.11.18 (Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39)
+Package Versions      : numpy==1.26.4, pandas==2.2.1, scikit-learn==1.4.0, scipy==1.12.0, statsmodels==0.14.1, matplotlib==3.8.3
+Dataset SHA match     : True
+Dataset Path          : data/dataset_empiris_edm_pgsd_25sks_10kelas_ses.csv
+Dataset SHA-256       : 5b2894f28f8447059d8e6a0a038de07c09d872e1e8224da14650244f272f8d7d
+Expected SHA-256      : 5b2894f28f8447059d8e6a0a038de07c09d872e1e8224da14650244f272f8d7d
+Master Entrypoint     : src/run_all.py (random_state=42, n_jobs=1)
+Duration (sec)        : 1151.53s
+Exit Code             : 0
+
+--- STDOUT ---
+================================================================================
+CROSS-COURSE MULTI-SOURCE LEARNING ANALYTICS PIPELINE (random_state=42)
+Expected Dataset SHA-256: 5b2894f28f8447059d8e6a0a038de07c09d872e1e8224da14650244f272f8d7d
+================================================================================
+[0/6] Loaded dataset: N = 435 unique students across 10 classes.
+[0/6] SES derivation diagnostics written (platform SES not present in CSV).
+[Step 1] Descriptive cohort summary (Table 1) and bivariate correlations (Fig. 1) saved.
+[Step 2] GroupKFold 10-Class Wilcoxon (Uncoupled_Final_Exam_Risk, HistGB vs RF): W_counts = 2.5 (p = 0.0391), W_prop = 2.5 (p = 0.0312)
+[Step 2] GroupKFold 10-Class Wilcoxon (Weighted_Grade_Risk, HistGB vs RF): W_counts = 2.0 (p = 0.0156), W_prop = 3.0 (p = 0.0195)
+[Step 2] Hierarchical CV benchmarks and exact Wilcoxon audits saved.
+[Step 3] Depth-Matched Equivalence (RF_d4 vs HistGB_d4): ΔPooled AUC point = +0.0126, boot mean = +0.0127, 95% CI [+0.0011, +0.0250], p = 0.0250; ΔMacro F1 point = +0.0067, boot mean = +0.0066, 95% CI [-0.0159, +0.0308], p = 0.6180
+[Step 3] Full vs Baseline 2 contrasts written to table04c.
+[Step 3] Descriptive Conjunctive Triage: Flagged = 36.55% (159/435), PPV = 96.23%, Recall = 57.30%, F1 = 0.7183
+[Step 3] Semi-OOS triage (LOCO): {'flagged_n': 146, 'flagged_pct': 33.56, 'precision': 96.58, 'recall': 52.81, 'accuracy': 69.89, 'f1': 0.6828, 'tp': 141, 'fp': 5, 'fn': 126, 'tn': 163}
+[Step 3] LOCO-CV, ablations, bootstrap/Holm tests, calibration, Murphy & EWS saved.
+[Step 4] Out-of-fold XAI importance, 3x3 stratification, Welch-Holm contrasts, and HC3 OLS saved.
+[Step 5] 30-cell quasi-identifier k-anonymity verified (UU PDP): min k = 7 >= 5 across all 30 cells (N = 435).
+[Step 6] Publication-grade 300-DPI figures (Fig1.png–Fig6.png) saved to results/figures/.
+[Step 7] Manuscript reconciliation: 34/34 claims MATCH the pipeline output.
+[revision] running src/08_supplementary_analyses.py
+[revision] running src/09_regularity_ei_decomposition.py
+[revision] running src/10_robustness_checks.py
+[revision] running src/11_additional_checks.py
+[revision] running src/12_additional_reanalysis.py
+================================================================================
+ALL PIPELINE STAGES (01-12) COMPLETED SUCCESSFULLY IN 1151.53s
+================================================================================
+================================================================================

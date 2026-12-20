@@ -1,0 +1,4 @@
+held_out_course,mid_z_cut,EI_cut,access_SD_cut,students,students_with_SD_at_or_below_cut,flags_two_criteria,flags_three_criteria,flags_changed_by_SD_criterion
+MK_1,1.25,70.0,0.5,215,3,154,154,0
+MK_2,1.25,70.0,0.5,132,0,102,102,0
+MK_3,0.75,70.0,0.5,88,0,69,69,0

@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# macOS, Windows & IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local re-run artifacts
+results/tables/generated_*.csv

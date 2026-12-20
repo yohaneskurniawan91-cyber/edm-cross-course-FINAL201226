@@ -1,0 +1,12 @@
+Course ID,Course Name,Class ID,Low SES (≤ 52.0%),Moderate SES (52.1–59.9%),Active SES (≥ 60.0%),Class Total (n)
+MK_1,Educational Research,KLS_01,16,13,13,42
+MK_1,Educational Research,KLS_02,16,10,19,45
+MK_1,Educational Research,KLS_03,12,14,15,41
+MK_1,Educational Research,KLS_04,14,9,21,44
+MK_1,Educational Research,KLS_05,9,18,16,43
+MK_2,Basic Concepts of Elem. Physics,KLS_06,18,17,11,46
+MK_2,Basic Concepts of Elem. Physics,KLS_07,14,10,18,42
+MK_2,Basic Concepts of Elem. Physics,KLS_08,15,14,15,44
+MK_3,Educational Communication,KLS_09,13,10,20,43
+MK_3,Educational Communication,KLS_10,9,18,18,45
+Total,All 3 Courses,10 Classes,136,133,166,435

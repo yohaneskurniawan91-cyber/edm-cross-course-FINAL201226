@@ -1,0 +1,5 @@
+comparison,delta_pooled_auc_point,delta_pooled_auc_boot_mean,auc_ci_95,auc_p_raw,auc_p_holm,delta_macro_f1_point,delta_macro_f1_boot_mean,f1_ci_95,f1_p_raw,f1_p_holm
+Full_vs_Formative (Logistic_L2),0.0207,0.0208,"[0.0061, 0.0365]",0.01,0.02,0.0279,0.0281,"[-0.0033, 0.0594]",0.07,0.11
+Full_vs_Formative (RF_d8),0.0374,0.0375,"[0.0178, 0.0583]",0.001,0.003,0.0452,0.0458,"[0.0101, 0.0807]",0.011,0.033
+Full_vs_Formative (HistGB_d4),0.0244,0.0245,"[0.0026, 0.0464]",0.03,0.03,0.0314,0.0318,"[-0.0007, 0.0645]",0.055,0.11
+Depth_matched_RF_d4_minus_HistGB_d4,0.0126,0.0127,"[0.0011, 0.0250]",0.025,,0.0067,0.0066,"[-0.0159, 0.0308]",0.618,

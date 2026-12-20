@@ -1,0 +1,15 @@
+feature_id,oof_delta_r2_mean,oof_delta_r2_sd,share_of_summed_delta_r2_pct
+mid_exam_z,0.253,0.0418,47.71
+student_engagement_score,0.0845,0.0384,15.93
+assignment_z,0.0539,0.0196,10.17
+quiz_z,0.0444,0.0233,8.37
+course_MK_3,0.0438,0.0189,8.26
+avg_hours_before_deadline,0.0188,0.0123,3.54
+course_MK_2,0.0178,0.0111,3.36
+access_interval_std_days,0.0098,0.0108,1.85
+ses_attendance_pct,0.0017,0.0041,0.32
+lms_total_clicks,0.0016,0.0043,0.3
+ses_feedback_pct,0.0011,0.0061,0.2
+ses_interaction_pct,-0.0001,0.0063,0.0
+lms_login_freq,-0.0003,0.0031,0.0
+on_time_submission_ratio,-0.0016,0.0037,0.0

@@ -1,0 +1,10 @@
+contrast,metric,role,delta,ci_low,ci_high,p_bootstrap,p_holm_all_contrasts
+Logistic (L2): full vs formative-only (source-only),pooled_AUC,primary (RQ1),0.0255,0.0089,0.0439,0.001,0.009000000000000001
+Logistic (L2): full vs formative-only (source-only),macro_AUC,primary (RQ1),0.0206,0.0051,0.038,0.013,0.026
+Logistic (L2): full vs formative-only (source-only),macro_F1_0.50,primary (RQ1),0.0386,0.0155,0.0646,0.001,0.009000000000000001
+Random Forest (depth 8): full vs formative-only (source-only),pooled_AUC,primary (RQ1),0.0429,0.0218,0.0653,0.001,0.009000000000000001
+Random Forest (depth 8): full vs formative-only (source-only),macro_AUC,primary (RQ1),0.0299,0.0078,0.0523,0.007,0.021
+Random Forest (depth 8): full vs formative-only (source-only),macro_F1_0.50,primary (RQ1),0.0479,0.0215,0.0778,0.001,0.009000000000000001
+HistGB (depth 4): full vs formative-only (source-only),pooled_AUC,primary (RQ1),0.0345,0.013,0.057,0.001,0.009000000000000001
+HistGB (depth 4): full vs formative-only (source-only),macro_AUC,primary (RQ1),0.0234,0.0043,0.0445,0.021,0.026
+HistGB (depth 4): full vs formative-only (source-only),macro_F1_0.50,primary (RQ1),0.0657,0.0391,0.0944,0.001,0.009000000000000001

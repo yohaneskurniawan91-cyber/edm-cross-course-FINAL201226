@@ -1,0 +1,6 @@
+Predictor Domain (Simultaneous Block Permutation),OOF ΔR² Mean,OOF ΔR² SD
+"Formative Assessments (mid_exam_z, assignment_z, quiz_z)",0.8957,0.0247
+"Temporal LMS Dynamics (Access SD, Lead Time, On-Time Ratio)",0.1052,0.0266
+Edlink SES Domain (Composite SES + 3 Sub-Components),0.0577,0.0234
+Curricular Context Dummies (Course Fixed Effects),0.0314,0.0100
+Raw LMS Volume (Login Frequency & Total Activity Clicks),0.0009,0.0009

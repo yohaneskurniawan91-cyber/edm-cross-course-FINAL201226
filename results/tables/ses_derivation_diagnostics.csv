@@ -1,0 +1,5 @@
+diagnostic,value
+R2_SES_on_all_derivation_inputs,1.0
+R2_SES_on_non_ESS_inputs,0.9401
+platform_SES_columns_in_csv,see loader
+SES_derivation_formula,composite=0.3*interaction+0.3*feedback+0.4*attendance; interaction=0.7*ESS_SRL_pct+0.3*on_time_pct; feedback=0.7*ESS_motivation_pct+0.3*quiz_avg; attendance=0.5*regularity(1-SD/6)+0.5*login(/60)
